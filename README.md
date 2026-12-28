@@ -78,8 +78,10 @@ you just wrote.
 
 Global instructions, mostly about output: answer first, a **Need from you:** block at
 the top, numbered steps, matter-of-fact errors, no closers. Also: dev-server port
-discipline, the memory-directory convention, safe settings.json edits, when to consult
-the advisor, and a few git and deploy guardrails.
+discipline, how much to test, not deferring blindly to other agents, when to write a
+memory, safe settings.json edits, when to consult the advisor, and a few git and deploy
+guardrails. Tuned for Opus 5.6 per
+[Getting the most out of Opus 5.6](https://claude.dev/blog/getting-the-most-out-of-opus-5-6/).
 
 ### Memory (`memory/MEMORY.md`)
 
